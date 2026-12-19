@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.14"
+  version: "1.9.15"
 
 package:
   name: python-discovery
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/python-discovery/python_discovery-${{ version }}.tar.gz
-  sha256: fe8ef14fa0cf529ff55f3a97b3b7bb271b736195cc51446fb1ba293be46d0062
+  sha256: 8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12
 
 build:
   number: 0
